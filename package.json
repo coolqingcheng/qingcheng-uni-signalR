@@ -1,0 +1,38 @@
+{
+  "name": "qingcheng-uni-signalr",
+  "version": "10.0.0",
+  "description": "Uni-app adapter for the official Microsoft SignalR JavaScript client.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "postbuild": "node -e \"require('fs').copyFileSync('README.md','dist/README.md')\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "signalr",
+    "uni-app",
+    "websocket"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@microsoft/signalr": "10.0.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3"
+  }
+}
